@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#321b35">
+  <meta name="description" content="VocalPages Privacy Policy. Learn what information VocalPages collects, how it is used, stored, and protected, and how to contact us.">
+  <title>Privacy Policy | VocalPages</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --plum: #321b35;
+      --plum-2: #563b59;
+      --linen: #f7f2e9;
+      --paper: #fffdf9;
+      --ink: #29252a;
+      --muted: #706973;
+      --line: #e8dfd5;
+      --accent: #9b765d;
+      --shadow: 0 18px 55px rgba(48, 29, 48, .09);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--linen);
+      color: var(--ink);
+      font: 16px/1.75 Georgia, "Times New Roman", serif;
+    }
+    a { color: var(--plum-2); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: var(--accent); }
+    .site-header {
+      background: var(--plum);
+      color: #fffaf3;
+      padding: 46px 22px 74px;
+      text-align: center;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: #fffaf3;
+      text-decoration: none;
+      font: 700 18px/1.2 system-ui, sans-serif;
+      letter-spacing: .04em;
+    }
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      border: 1px solid rgba(255,255,255,.55);
+      border-radius: 12px;
+      font: 700 21px Georgia, serif;
+    }
+    .site-header h1 {
+      margin: 28px 0 8px;
+      font: 500 clamp(34px, 5vw, 48px)/1.15 Georgia, serif;
+      letter-spacing: -.025em;
+    }
+    .site-header p {
+      margin: 0;
+      color: #e7dce5;
+      font: 14px/1.6 system-ui, sans-serif;
+    }
+    .page-wrap {
+      width: min(100% - 32px, 1040px);
+      margin: -38px auto 64px;
+      position: relative;
+    }
+    .policy-card {
+      display: grid;
+      grid-template-columns: 235px minmax(0, 1fr);
+      background: var(--paper);
+      border: 1px solid rgba(83, 59, 76, .08);
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    aside {
+      padding: 34px 25px;
+      background: #fbf8f2;
+      border-right: 1px solid var(--line);
+    }
+    .toc-title {
+      margin: 0 0 15px;
+      color: var(--plum);
+      font: 700 12px/1.4 system-ui, sans-serif;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .toc { margin: 0; padding: 0; list-style: none; }
+    .toc li { margin: 0; }
+    .toc a {
+      display: block;
+      padding: 7px 0;
+      color: #625963;
+      text-decoration: none;
+      font: 13px/1.45 system-ui, sans-serif;
+    }
+    .toc a:hover { color: var(--plum); }
+    main { min-width: 0; padding: 42px clamp(24px, 5vw, 58px) 54px; }
+    .intro {
+      margin: 0 0 30px;
+      padding: 19px 22px;
+      border-left: 3px solid var(--accent);
+      background: #f8f3eb;
+      color: #514850;
+      border-radius: 0 9px 9px 0;
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px 24px;
+      margin: 0 0 27px;
+      color: var(--muted);
+      font: 13px/1.5 system-ui, sans-serif;
+    }
+    .meta strong { color: var(--plum); font-weight: 650; }
+    section { scroll-margin-top: 24px; margin: 35px 0 0; }
+    section:first-of-type { margin-top: 0; }
+    h2 {
+      margin: 0 0 13px;
+      color: var(--plum);
+      font: 600 23px/1.3 Georgia, serif;
+      letter-spacing: -.01em;
+    }
+    h3 {
+      margin: 22px 0 8px;
+      color: #49364b;
+      font: 700 16px/1.4 system-ui, sans-serif;
+    }
+    p { margin: 0 0 13px; }
+    ul { margin: 9px 0 16px; padding-left: 23px; }
+    li { padding-left: 3px; margin: 5px 0; }
+    .contact {
+      padding: 21px 23px;
+      margin-top: 16px;
+      background: #f8f3eb;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+    .contact p:last-child { margin-bottom: 0; }
+    .closing {
+      margin-top: 38px;
+      padding-top: 23px;
+      border-top: 1px solid var(--line);
+      color: var(--plum);
+      font-style: italic;
+    }
+    footer {
+      padding: 0 20px 34px;
+      text-align: center;
+      color: var(--muted);
+      font: 12px/1.6 system-ui, sans-serif;
+    }
+    @media (max-width: 760px) {
+      .site-header { padding: 34px 18px 66px; }
+      .policy-card { grid-template-columns: 1fr; }
+      aside { padding: 23px 25px; border-right: 0; border-bottom: 1px solid var(--line); }
+      .toc { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 18px; }
+      main { padding: 30px 24px 40px; }
+    }
+    @media (max-width: 420px) {
+      .toc { grid-template-columns: 1fr; }
+      .page-wrap { width: min(100% - 20px, 1040px); }
+      main { padding: 26px 19px 34px; }
+    }
+    @media print {
+      body { background: #fff; color: #000; font-size: 11pt; }
+      .site-header { background: #fff; color: #000; padding: 15px 0 25px; }
+      .site-header p, .brand { color: #333; }
+      .brand-mark { border-color: #777; }
+      .page-wrap { width: 100%; margin: 0; }
+      .policy-card { display: block; border: 0; box-shadow: none; }
+      aside { display: none; }
+      main { padding: 0; }
+      a { color: #000; }
+      section { break-inside: avoid; }
+      footer { padding-top: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="VocalPages">
+      <span class="brand-mark" aria-hidden="true">V</span>
+      <span>VOCALPAGES</span>
+    </a>
+    <h1>Privacy Policy</h1>
+    <p>Your privacy matters. Here is how VocalPages handles your information.</p>
+  </header>
+
+  <div class="page-wrap">
+    <div class="policy-card">
+      <aside aria-label="Privacy policy contents">
+        <p class="toc-title">On this page</p>
+        <nav>
+          <ul class="toc">
+            <li><a href="#introduction">1. Introduction</a></li>
+            <li><a href="#information">2. Information We Collect</a></li>
+            <li><a href="#use">3. How We Use Information</a></li>
+            <li><a href="#third-parties">4. Third-Party Services</a></li>
+            <li><a href="#security">5. Storage and Security</a></li>
+            <li><a href="#sharing">6. Data Sharing</a></li>
+            <li><a href="#deletion">7. Account Deletion</a></li>
+            <li><a href="#children">8. Children's Privacy</a></li>
+            <li><a href="#rights">9. Your Privacy Rights</a></li>
+            <li><a href="#retention">10. Data Retention</a></li>
+            <li><a href="#changes">11. Policy Changes</a></li>
+            <li><a href="#contact">12. Contact Us</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <main>
+        <div class="meta">
+          <span><strong>Effective Date:</strong> December 22, 2026</span>
+          <span><strong>Last Updated:</strong> December 22, 2026</span>
+        </div>
+
+        <p class="intro">
+          This Privacy Policy explains what information we collect, how we use and protect it,
+          and the choices available to you when you use the VocalPages application.
+        </p>
+
+        <section id="introduction">
+          <h2>1. Introduction</h2>
+          <p>Welcome to <strong>VocalPages</strong> ("we", "our", or "us"). VocalPages is a digital reading application that allows users to discover, read, save, and download books.</p>
+          <p>We respect your privacy and are committed to protecting your personal information. This Privacy Policy describes our information practices when you use VocalPages.</p>
+          <p>By using VocalPages, you acknowledge the practices described in this Privacy Policy. Where applicable law requires consent, we will request it separately.</p>
+        </section>
+
+        <section id="information">
+          <h2>2. Information We Collect</h2>
+          <h3>2.1 Account Information</h3>
+          <p>When you create and use an account, we may collect:</p>
+          <ul>
+            <li>Full name and username.</li>
+            <li>Email address.</li>
+            <li>Authentication information. Your password is managed through Supabase Authentication; VocalPages does not need to store your password in readable form.</li>
+            <li>Profile photograph, if you choose to upload one.</li>
+          </ul>
+          <p>This information is used to create and manage your account and provide account-related features.</p>
+
+          <h3>2.2 Reading Activity</h3>
+          <p>To provide reading progress and reading streak features, we may process:</p>
+          <ul>
+            <li>Books you read and your reading progress.</li>
+            <li>Bookmarks and reading-session information.</li>
+            <li>Daily reading activity, streaks, and points.</li>
+          </ul>
+          <p>This information helps you continue reading where you left off and track your reading activity.</p>
+
+          <h3>2.3 Saved and Downloaded Books</h3>
+          <p>VocalPages lets you save and download books. Information about saved books, downloaded books, bookmarks, and reading progress may be stored locally on your device. Downloaded files and local reading data may remain on your device until you remove them, clear the app's data, or uninstall the application.</p>
+
+          <h3>2.4 Profile and Friends Information</h3>
+          <p>Profile features may process your full name, username, and profile photograph. This information supports your profile and social features, including finding and connecting with other VocalPages users.</p>
+
+          <h3>2.5 Device and Advertising Information</h3>
+          <p>VocalPages may use Google AdMob to display advertisements. Depending on your device settings, consent choices, and the ad configuration in use, Google and its advertising partners may process information such as:</p>
+          <ul>
+            <li>Advertising ID or other advertising-related identifiers.</li>
+            <li>Device and app information.</li>
+            <li>IP address and approximate location inferred from it.</li>
+            <li>Ad impressions, interactions, and diagnostic information.</li>
+          </ul>
+          <p>This information may be used for ad delivery, measurement, fraud prevention, and related purposes under Google's policies and applicable law.</p>
+        </section>
+
+        <section id="use">
+          <h2>3. How We Use Your Information</h2>
+          <p>We use information for purposes including:</p>
+          <ul>
+            <li>Creating, authenticating, and managing user accounts.</li>
+            <li>Providing access to books and reading materials.</li>
+            <li>Saving reading progress and bookmarks.</li>
+            <li>Tracking daily reading activity, streaks, and points.</li>
+            <li>Providing profile and friends functionality.</li>
+            <li>Managing saved and downloaded books.</li>
+            <li>Displaying and measuring advertisements through Google AdMob.</li>
+            <li>Maintaining, troubleshooting, and improving application performance and security.</li>
+            <li>Responding to support requests and complying with legal obligations.</li>
+          </ul>
+          <p>We do not sell your personal information.</p>
+        </section>
+
+        <section id="third-parties">
+          <h2>4. Third-Party Services</h2>
+          <p>VocalPages relies on third-party providers for certain application functions. Those providers may process information under their own privacy policies and terms.</p>
+
+          <h3>4.1 Supabase</h3>
+          <p>We use Supabase for services that may include user authentication, database hosting, and file storage. Information stored through these services may include account details, profile information, book-related data, and reading activity.</p>
+          <p>Supabase Privacy Policy: <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">https://supabase.com/privacy</a></p>
+
+          <h3>4.2 Google AdMob</h3>
+          <p>We may use Google AdMob to display advertisements in VocalPages. Google may process information for advertising, ad measurement, fraud prevention, and other purposes described in its policies. Ad personalization and consent options may depend on your region, device settings, and the configuration used in the app.</p>
+          <p>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></p>
+          <p>Google Advertising Technologies: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/ads</a></p>
+        </section>
+
+        <section id="security">
+          <h2>5. Data Storage and Security</h2>
+          <p>Depending on the information and feature, data may be stored on Supabase servers, in Supabase Storage, or locally on your device using application storage.</p>
+          <p>We take reasonable technical and organizational measures intended to protect personal information against unauthorized access, alteration, disclosure, or destruction. These measures include authentication and database access controls.</p>
+          <p>No method of electronic transmission or storage is completely secure. We therefore cannot guarantee absolute security.</p>
+        </section>
+
+        <section id="sharing">
+          <h2>6. Data Sharing</h2>
+          <p>We do not sell, rent, or trade your personal information. We may disclose information when reasonably necessary to:</p>
+          <ul>
+            <li>Service providers that help operate authentication, database, storage, or advertising features.</li>
+            <li>Protect the security and integrity of VocalPages and its users.</li>
+            <li>Comply with applicable laws, lawful requests, or legal obligations.</li>
+            <li>Establish, exercise, or defend legal claims.</li>
+          </ul>
+          <p>Third-party providers process information according to their own terms and privacy practices. We do not authorize them to use your information for purposes unrelated to providing their services to us, subject to their applicable policies and legal obligations.</p>
+        </section>
+
+        <section id="deletion">
+          <h2>7. Account Deletion and Data Removal</h2>
+          <p>You may request deletion of your VocalPages account using the account deletion feature available in the application. Account deletion is permanent and may not be reversible.</p>
+          <p>When your account is deleted, we intend to delete associated account information and personal data from our systems, subject to applicable legal requirements and legitimate retention obligations.</p>
+          <p>Please note:</p>
+          <ul>
+            <li>Your account will no longer be accessible after deletion.</li>
+            <li>Profile information and associated account data will be deleted as applicable.</li>
+            <li>Files and other information stored locally on your device, including downloaded books, may need to be removed separately from the device.</li>
+            <li>Some information may be retained for a limited period where required by law, to resolve disputes, or for legitimate security purposes.</li>
+          </ul>
+        </section>
+
+        <section id="children">
+          <h2>8. Children's Privacy</h2>
+          <p>VocalPages is not intended to knowingly collect personal information from children in violation of applicable privacy laws. We do not knowingly collect personal information from children where parental consent or another legal basis is required and has not been obtained.</p>
+          <p>If you believe a child has provided personal information inappropriately, please contact us so we can review the matter and take appropriate action.</p>
+        </section>
+
+        <section id="rights">
+          <h2>9. Your Privacy Rights</h2>
+          <p>Depending on your location and applicable law, you may have rights to:</p>
+          <ul>
+            <li>Request access to personal information we hold about you.</li>
+            <li>Request correction of inaccurate information.</li>
+            <li>Request deletion of your personal information.</li>
+            <li>Withdraw consent where processing is based on consent.</li>
+            <li>Ask questions or raise concerns about how your information is used.</li>
+          </ul>
+          <p>You can manage some information through your VocalPages account and your device settings. You may also contact us using the details below.</p>
+        </section>
+
+        <section id="retention">
+          <h2>10. Data Retention</h2>
+          <p>We retain personal information for as long as reasonably necessary to provide the application and its features, fulfill the purposes described in this policy, comply with legal obligations, resolve disputes, and enforce our agreements.</p>
+          <p>When information is no longer required, we take reasonable steps to delete or anonymize it, subject to applicable retention requirements.</p>
+        </section>
+
+        <section id="changes">
+          <h2>11. Changes to This Privacy Policy</h2>
+          <p>We may update this Privacy Policy to reflect changes to VocalPages, our services, our information practices, or legal requirements. We will publish the updated policy on this page and revise the “Last Updated” date.</p>
+          <p>We encourage you to review this page periodically.</p>
+        </section>
+
+        <section id="contact">
+          <h2>12. Contact Us</h2>
+          <p>If you have questions, concerns, or requests relating to this Privacy Policy or your personal information, contact us:</p>
+          <div class="contact">
+            <p><strong>Application:</strong> VocalPages</p>
+            <p><strong>Developer:</strong> Rashid Minhas</p>
+            <p><strong>Email:</strong> <a href="mailto:vocalpages.minhas@gmail.com">vocalpages.minhas@gmail.com</a></p>
+          </div>
+          <p>We will make reasonable efforts to review and respond to privacy-related inquiries.</p>
+        </section>
+
+        <p class="closing"><strong>Thank you for using VocalPages.</strong><br>Your privacy matters to us, and we are committed to providing a safe and enjoyable reading experience.</p>
+      </main>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2026 VocalPages. All rights reserved.
+  </footer>
+</body>
+</html>
